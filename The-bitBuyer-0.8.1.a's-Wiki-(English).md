@@ -1,3 +1,6 @@
+This page is a simple translation of the [Japanese Wiki](https://github.com/ShoheiKIMURA389/The-Cryptocurrency-Auto-Trading-Application-bitBuyer-0.8.1.a/wiki/The-bitBuyer-0.8.1.a's-Wiki%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%EF%BC%89) into English.<br>
+Please note that the content is tailored for a Japanese audience.
+
 # bitBuyer Project (0.8.1.a)
 The bitBuyer project is a "cryptocurrency automated trading application development project" that Shohei KIMURA personally launched as a social contribution activity on October 29, 2023. Cryptocurrencies refer to assets such as Bitcoin (BTC) and Ethereum (ETH), and this project, in simple terms, involves developing an application that "automatically trades Bitcoin against the Japanese yen". This project is open-source, meaning anyone can freely access the source code at no cost. Modifications to the source code are permitted within the scope of personal use. Additionally, under the "GPLv3" license, third parties are allowed to redistribute modified versions of the source code. The term "0.8.1.a" in the name of the original version, "bitBuyer 0.8.1.a", signifies that this is the original version and not a revised version created by a third party. Therefore, it does not represent the application's version number. (Currently, the application remains incomplete, so no versioning is being applied.)
 
