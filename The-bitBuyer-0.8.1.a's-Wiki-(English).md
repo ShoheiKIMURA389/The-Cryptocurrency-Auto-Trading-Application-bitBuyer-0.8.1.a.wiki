@@ -32,7 +32,7 @@ Given the nature of "bitBuyer 0.8.1.a", which performs automated cryptocurrency 
 ## Current Development Status
 "bitBuyer 0.8.1.a" is currently under development for the component responsible for executing HTTP API requests. The features that have already been developed are summarized below.
 
-Note: after a development hiatus from the end of June 2024 to the end of October 2024, the current focus is on enhancing the [official site](https://coin-clash-lab.com). Development will resume once this task is completed ([latest update](https://coin-clash-lab.com/category/%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b)).
+Note: after a development hiatus from the end of June 2024 to the end of October 2024, the current focus is on enhancing the [official site](https://coin-clash-lab.com). Development will resume once this task is completed ([latest update](https://bitbuyer.dev/category/%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b)).
 
 * Overall graphical user interface (GUI).
 * System log display functionality.
