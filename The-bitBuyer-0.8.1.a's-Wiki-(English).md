@@ -34,6 +34,9 @@ This philosophy extends beyond "bitBuyer 0.8.1.a"—it will also be applied to t
 
 Overall, the bitBuyer Project aims to provide educational value through all publicly available source code, contributing to the development of practical programming skills among beginners.
 
+* [Open Source Revolution: How "bitBuyer 0.8.1.a" Will Shape the Future](https://bitbuyer.dev/2025/03/12/%e3%82%aa%e3%83%bc%e3%83%97%e3%83%b3%e3%82%bd%e3%83%bc%e3%82%b9-%e9%9d%a9%e5%91%bd-bitbuyer-0-8-1-a-%e5%a4%89%e3%81%88%e3%82%8b-%e6%9c%aa%e6%9d%a5/)
+* [A Study on Enhancing the Sustainability of bitBuyer 0.8.1.a](https://bitbuyer.dev/2025/03/14/bitbuyer-0-8-1-a-%e6%8c%81%e7%b6%9a%e5%8f%af%e8%83%bd%e6%80%a7-%e5%bc%b7%e5%8c%96-%e7%a0%94%e7%a9%b6/)
+
 ## The Added Value of the bitBuyer Project
 From the past to the present, open-source software (OSS) development projects have consistently faced a major challenge: securing funds for incentives to contributors and infrastructure maintenance (such as development environment costs, server fees, and website operations).
 
