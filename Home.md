@@ -6,4 +6,4 @@ Welcome to The Cryptocurrency Auto Trading Application "bitBuyer 0.8.1.a" Wiki!
 
 【開発参加希望者向け / For Those Interested in Participating in Development】
 * [bitBuyerコミュニティ規約](https://bitbuyer.dev/2025/03/16/bitbuyer-コミュニティ-規約)
-* bitBuyer Community Terms and Conditions
+* [bitBuyer Community Terms](https://bitbuyer.dev/2025/03/18/bitbuyer-community-terms)
