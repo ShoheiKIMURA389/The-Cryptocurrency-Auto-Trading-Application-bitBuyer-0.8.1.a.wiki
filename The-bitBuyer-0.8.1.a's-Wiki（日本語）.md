@@ -30,6 +30,7 @@ bitBuyerプロジェクトの最終的な目標は、あらゆるスタートア
 
 * [Appleシリコン](https://www.google.com/search?q=Apple%E3%82%B7%E3%83%AA%E3%82%B3%E3%83%B3%20%E3%81%A8%E3%81%AF)の[ARMアーキテクチャ](https://www.google.com/search?q=ARM%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3%20%E3%81%A8%E3%81%AF)に依存する[ライブラリ](https://www.google.com/search?q=%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%20%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%20%E3%81%A8%E3%81%AF)の変更（再パッケージング）。
 * [Apple Neural Engine](https://www.google.com/search?q=Apple%20Neural%20Engine%20%E3%81%A8%E3%81%AF)を使用したAI処理部分の変更。
+
 特に後者に関しては、より高度な知識と技術が必要な作業となるため、プログラミング初学者はChatGPT等の[生成AI](https://www.google.com/search?q=%E7%94%9F%E6%88%90AI%20%E3%81%A8%E3%81%AF)の支援を受けながら作業を行うことが推奨されます。
 
 ## コア機能
