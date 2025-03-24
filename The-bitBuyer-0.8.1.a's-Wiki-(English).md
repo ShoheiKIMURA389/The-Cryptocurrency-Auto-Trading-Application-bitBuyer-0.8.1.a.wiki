@@ -129,9 +129,9 @@ Another entertainment-focused feature will allow users to query ChatGPT for mark
 * This function enables users to check whether the AI-selected trading strategy aligns with the current market sentiment.
 * If necessary, users can feed their own judgment into the AI model's training data, influencing future decision-making.
 
-At first glance, this may seem like a useful feature. However, "bitBuyer 0.8.1.a" employs a five-year online learning model, meaning that market sentiment is already incorporated over time.
+While this may initially appear to be a beneficial feature, it is important to note that "bitBuyer 0.8.1.a" is designed to learn and improve continuously over a five-year period using live market data, during which time market sentiment is already taken into account.
 
-Since the application focuses on short-term trading, additional market sentiment adjustments will have minimal impact.
+In particular, given that the application is focused on day trading and other short-term trading strategies, the influence of any additional market sentiment input is expected to be limited.
 
 #### 3. Historical Data CSV Export
 Most cryptocurrency exchanges already provide trade performance reports, but "bitBuyer 0.8.1.a" is designed to connect to up to five exchanges simultaneously, executing different trades on each.
