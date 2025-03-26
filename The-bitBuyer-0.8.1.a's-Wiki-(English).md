@@ -8,6 +8,24 @@ This project is open-source, allowing anyone to freely access the source code at
 
 * [Lo que no le conté a nadie… hasta hoy.](https://bitbuyer.dev/2025/03/22/lo-que-no-le-conte-a-nadie-hasta-hoy/)
 
+---
+
+## Why automated Bitcoin trading now, of all times?
+— We get that question a lot. But our answer is simple:
+
+“Now? No — it's just that finally, something sane has arrived.”
+
+Some may wonder, “Are you saying the previous ones weren’t sane?” Of course not. We're not trying to dismiss past projects as careless or unserious. However, if we define “sane” in terms of sustainability as open-source software, design philosophy, and ease of learning for users, then bitBuyer 0.8.1.a is a rare project that genuinely strives to meet all three at once.
+
+It may not look flashy — but it runs, it’s readable, and it grows.
+That’s the kind of sensible design we're aiming for.
+
+...That said, if you look at the feature set alone, it's actually quite bold.
+But that’s exactly the point: plain on the outside, eccentric on the inside.
+That’s bitBuyer 0.8.1.a.
+
+---
+
 The cryptocurrency automated trading AI application, codenamed "bitBuyer 0.8.1.a", possesses the potential to solve the "funding" challenges faced by many open-source software development projects due to its autonomous ability to trade Bitcoin and other cryptocurrencies automatically. The bitBuyer Project envisions a future where various open-source software development projects can utilize "bitBuyer 0.8.1.a" to overcome financial constraints.
 
 Once "bitBuyer 0.8.1.a" reaches a fully functional and stable release, the bitBuyer Project plans to develop a general-purpose corporate accounting system as its next open-source software (OSS), leveraging the financial resources generated from automated trading profits. This general-purpose corporate accounting system, developed by the bitBuyer Project, will be publicly available for free while offering extensive features and high reliability. It aims to challenge the current norm where all accounting systems are paid services, reinforcing the perception that "paid software is the standard."
@@ -108,6 +126,13 @@ Despite these efforts to minimize compatibility issues, users who wish to use "b
 ### The Only Drawback: Manual API Configuration
 If there is one drawback to "bitBuyer 0.8.1.a", it is this manual configuration process. While the application is designed for broad compatibility, setting up API connections with unsupported exchanges requires user intervention. However, once properly configured, the system is designed to handle automated trading seamlessly.
 
+### Towards a Smarter and More Collaborative Future
+The cryptocurrency automated trading AI application, codenamed "bitBuyer 0.8.1.a" is also envisioned to incorporate federated learning, in addition to online machine learning. This approach enables each user to train trading strategies locally on their own device, without ever sharing individual trading histories or sensitive personal data. Instead, only the trained model weights are exchanged and aggregated, allowing the system as a whole to improve continuously in a privacy-preserving manner.
+
+In crypto markets, a major issue arises from the phenomenon known as market homogenization — where multiple participants begin adopting identical or similar strategies, leading to a convergence of behavior. This diminishes asymmetry in the market, erodes strategic advantages, and ultimately reduces the predictability of price movements.
+
+Federated learning, as a form of decentralized collective intelligence, offers a compelling solution. It preserves the diversity of user nodes while enhancing the system’s overall adaptability and strategic creativity. Through this architecture, bitBuyer 0.8.1.a aspires to foster a dynamic environment where both users and the application itself can learn and evolve together — all while safeguarding privacy and ensuring the long-term viability of the project as open-source software.
+
 ## Additional Features
 ### Continuous Operation & Performance Optimization
 The cryptocurrency automated trading AI application, codenamed "bitBuyer 0.8.1.a", is designed to execute automated cryptocurrency trading continuously, 24/7, 365 days a year. Given this requirement, it is essential to maximize the efficiency of AI processing and other system components while minimizing the application's resource consumption on the user's system.
@@ -158,14 +183,17 @@ The cryptocurrency automated trading AI application, codenamed "bitBuyer 0.8.1.a
 * AES encryption for API keys and API secrets
 
 ### Upcoming Features & Development Plans
-* Resumption of HTTP API request execution module development
-* Update the "Connection Settings" GUI to accommodate HTTP API request execution
-* Periodic automatic encryption key rotation
-* AI processing module (detailed development flow will be determined in consultation with ChatGPT)
-* Engine status GUI for monitoring automated trading algorithms
-* Profit estimation feature
-* Market sentiment analysis using ChatGPT
-* Historical data CSV export feature
+1. Completion of HTTP API execution module
+1. Completion of GUI for editing connection destinations
+1. Periodic update mechanism for encryption keys (communication layer)
+1. Conceptualization and basic implementation of AI processing
+1. Internal storage of training logs (foundation for federated learning)
+1. Model versioning system (essential for federated learning)
+1. Prototype of federated learning (manual exchange of model weights)
+1. Full federated learning implementation (automated aggregation and redistribution of weights)
+1. Profit estimation feature (optional add-on)
+1. Market sentiment analysis powered by ChatGPT (optional add-on)
+1. Historical data export to CSV (optional add-on)
 
 Development plans will be adjusted and expanded based on progress.
 
