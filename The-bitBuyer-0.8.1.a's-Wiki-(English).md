@@ -25,6 +25,9 @@ The bitBuyer Project was launched in October 2023 with the goal of enabling anyo
 
 Taking these factors into account, the bitBuyer Project was initiated to create a solution that allows anyone to automate cryptocurrency trading with ease.
 
+* [The Threat of AI Regulation—and Its Unsettling Implications for bitBuyer](https://bitbuyer.dev/2025/03/26/the-threat-of-ai-regulation-and-its-unsettling-implications-for-bitbuyer/)
+* [The Cyberization Has Already Begun: A New Form of Intelligence Blending Generative AI and Humans](https://bitbuyer.dev/2025/03/26/the-cyberization-has-already-begun-a-new-form-of-intelligence-blending-generative-ai-and-humans/)
+
 ## The purpose of the project
 The bitBuyer Project is committed to its core objective of making cryptocurrency trading automation accessible to everyone. As part of this commitment, the project adopts a policy of incorporating comprehensive and beginner-friendly documentation within its source code, ensuring clarity for those new to programming.
 
