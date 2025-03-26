@@ -6,6 +6,22 @@
 
 * [Lo que no le conté a nadie… hasta hoy.](https://bitbuyer.dev/2025/03/22/lo-que-no-le-conte-a-nadie-hasta-hoy/)
 
+---
+
+## なぜ今さらビットコインの自動取引？
+──よく聞かれます。しかし、私たちの答えはシンプルです。
+
+「いまさら？──いや、ようやく “まともな奴” が来ただけです」
+
+「じゃあいままでのはまともじゃないのか？」という声もあるかもしれません。もちろん、「これまでのプロジェクトが不真面目だった」と言いたいわけではありません。ただ、“まとも” という言葉を、OSSの持続可能性・設計思想・ユーザーの学びやすさという軸で捉えたときに、『[bitBuyer 0.8.1.a](https://github.com/ShoheiKIMURA389/The-Cryptocurrency-Auto-Trading-Application-bitBuyer-0.8.1.a)』はその3点を同時に成立させようとする珍しい存在です。
+
+派手さはなくても、本当に動き、読めて、“育つ” ──そんな「正気の設計」を目指しています。
+
+……とはいえ、機能設計だけを見れば、実はけっこう派手です。
+でもそれもそのはず。“見た目はシンプル、中身は変態”。それが『[bitBuyer 0.8.1.a](https://github.com/ShoheiKIMURA389/The-Cryptocurrency-Auto-Trading-Application-bitBuyer-0.8.1.a)』。
+
+---
+
 ビットコイン等暗号資産自動取引AIアプリケーション、コードネーム『[bitBuyer 0.8.1.a](https://github.com/ShoheiKIMURA389/The-Cryptocurrency-Auto-Trading-Application-bitBuyer-0.8.1.a)』は、アプリケーション自らが自律的に自動でビットコイン等の売買を行うという特性上、多くのオープンソースソフトウェア開発プロジェクトが直面する「資金調達」問題を解決する可能性を秘めております。bitBuyerプロジェクトは、将来のあらゆるオープンソースソフトウェア開発プロジェクトが『[bitBuyer 0.8.1.a](https://github.com/ShoheiKIMURA389/The-Cryptocurrency-Auto-Trading-Application-bitBuyer-0.8.1.a)』を活用することで、資金問題を解決する未来を描いております。
 
 ビットコイン等暗号資産自動取引AIアプリケーション、コードネーム『[bitBuyer 0.8.1.a](https://github.com/ShoheiKIMURA389/The-Cryptocurrency-Auto-Trading-Application-bitBuyer-0.8.1.a)』が全ての機能を備えた安定版となった暁には、bitBuyerプロジェクトは、『[bitBuyer 0.8.1.a](https://github.com/ShoheiKIMURA389/The-Cryptocurrency-Auto-Trading-Application-bitBuyer-0.8.1.a)』が生み出す自動取引益という資金力を背景に、汎用型企業経理システムを次のOSS（オープンソースソフトウェア）として開発いたします。bitBuyerプロジェクトによる汎用型企業経理システムは豊富な機能と信頼性と共に無料で公開され、数ある経理システムが全て有料であり、「有料が当たり前」という固定観念を生み出している現状を破壊します。この開発フェーズが終了した後は、bitBuyerプロジェクトは企業が必要とするシステム群の開発に順次着手し、完成と共に無料で公開いたします。これにより、bitBuyerプロジェクトは「企業システムはOSSが標準」という時代を切り開きます。
@@ -43,6 +59,8 @@ bitBuyerプロジェクトの最終的な目標は、あらゆるスタートア
 
 また別の注意点として、『[bitBuyer 0.8.1.a](https://github.com/ShoheiKIMURA389/The-Cryptocurrency-Auto-Trading-Application-bitBuyer-0.8.1.a)』の動作テストは暗号資産取引所「[bitFlyer](https://bitflyer.com/ja-jp)」でのみ行われるため、これ以外の[取引所または販売所](https://www.google.com/search?q=%E6%9A%97%E5%8F%B7%E8%B3%87%E7%94%A3%20%E5%8F%96%E5%BC%95%E6%89%80%20%E8%B2%A9%E5%A3%B2%E6%89%80%20%E9%81%95%E3%81%84)での利用には互換性の点で問題が生じる可能性がございます。『[bitBuyer 0.8.1.a](https://github.com/ShoheiKIMURA389/The-Cryptocurrency-Auto-Trading-Application-bitBuyer-0.8.1.a)』は高いレベルの汎用性を追求した設計とするため、「[bitbank](https://github.com/bitbankinc/bitbank-api-docs/blob/master/README_JP.md)」「[BitTrade](https://api-doc.bittrade.co.jp/)」「[Coincheck](https://coincheck.com/ja/documents/exchange/api)」「[GMOコイン](https://api.coin.z.com/docs/?python)」のAPIドキュメントも参照して、これらの取引所の仕様にも対応し、さらに[HTTP APIリクエスト](https://www.google.com/search?q=HTTP%20API%20%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%20%E3%81%A8%E3%81%AF)時の[リクエストボディ](https://www.google.com/search?q=HTTP%20API%20%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%20%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%83%9C%E3%83%87%E3%82%A3%20%E3%81%A8%E3%81%AF)には、一般的に採用されている[JSON形式](https://www.google.com/search?q=JSON%E5%BD%A2%E5%BC%8F%20%E3%81%A8%E3%81%AF)に加えて[XML形式](https://www.google.com/search?q=XML%E5%BD%A2%E5%BC%8F%20%E3%81%A8%E3%81%AF)や単なる[URLクエリ](https://www.google.com/search?q=URL%E3%82%AF%E3%82%A8%E3%83%AA%20%E3%81%A8%E3%81%AF)にも対応しております（HTTP APIへのリクエスト実行部分は現在開発中）。また認証方式（[署名](https://www.google.com/search?q=API%20%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%20%E7%BD%B2%E5%90%8D%20%E3%81%A8%E3%81%AF)）は[HMAC-SHA256](https://www.google.com/search?q=HMAC-SHA256%20%E3%81%A8%E3%81%AF)に標準対応とし、さらに別の認証方式にも対応することを検討しております。また、レスポンスデータからのデータの抽出及び正規化も、どのようなレスポンスデータが返されても対応できるように設計されております。これらの対応からお分かりの通り、取引所との互換性の点で問題が生じる可能性は可能な限り排除する設計となっておりますが、アプリケーションが設計時に参照していない取引所で自動取引を行うには、「接続先編集」画面で、その取引所のAPIドキュメントに記載の仕様に則った設定を行う必要がございます。『[bitBuyer 0.8.1.a](https://github.com/ShoheiKIMURA389/The-Cryptocurrency-Auto-Trading-Application-bitBuyer-0.8.1.a)』の唯一の難点を挙げるとすれば、この設定部分です。
 
+さらにビットコイン等暗号資産自動取引AIアプリケーション、コードネーム『[bitBuyer 0.8.1.a](https://github.com/ShoheiKIMURA389/The-Cryptocurrency-Auto-Trading-Application-bitBuyer-0.8.1.a)』では、オンライン機械学習に加えて[フェデレーテッドラーニング](https://www.google.com/search?q=%E3%83%95%E3%82%A7%E3%83%87%E3%83%AC%E3%83%BC%E3%83%86%E3%83%83%E3%83%89%E3%83%A9%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%20%E3%81%A8%E3%81%AF)（連合学習）機能の導入を構想しております。これは、各ユーザーが自らの端末で取引戦略の学習を行い、個別の取引履歴やプライバシー情報を共有することなく、学習済みモデルの重みのみを交換・統合することで、システム全体としての継続的な性能向上を図るものです。暗号資産市場においては、市場構造の変化に加えて、複数の参加者が同一または類似の戦略を採用することで取り引きパターンが収束し、価格変動の予測可能性が失われる「市場の均質化」が大きな問題となります。均質化とは、参加者の行動が過度に似通うことで市場の非対称性が消失し、結果としてどの戦略も優位性を持たなくなる状態を指します。こうした “集団知” に基づく分散学習の仕組みは、各ユーザー（[ノード](https://www.google.com/search?q=%E3%83%95%E3%82%A7%E3%83%87%E3%83%AC%E3%83%BC%E3%83%86%E3%83%83%E3%83%89%E3%83%A9%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%20%E3%83%8E%E3%83%BC%E3%83%89%20%E3%81%A8%E3%81%AF)）の多様性を維持しつつも、全体としての適応力と戦略的創造性を高めるために不可欠です。『bitBuyer 0.8.1.a』では、個人のプライバシー保護とOSSとしての進化可能性を両立させるこの構造を通じて、ユーザーとアプリケーションの双方が “ともに育つ” 環境の実現を目指しています。
+
 ## 追加機能
 ビットコイン等暗号資産自動取引AIアプリケーション、コードネーム『[bitBuyer 0.8.1.a](https://github.com/ShoheiKIMURA389/The-Cryptocurrency-Auto-Trading-Application-bitBuyer-0.8.1.a)』はビットコイン等の暗号資産の自動取引を行うという特性上、24時間365日稼働し続けることが要求されます。このため、AI処理部分やその他のコンポーネント（部品）のパフォーマンス、及びメモリの使用効率を最大限効率化し、ユーザーの使用環境のリソース占有率を可能な限り抑える必要がございます。このための配慮の一環として、システムログが一定量以上溜まらないようにする機能が実装されております。『[bitBuyer 0.8.1.a](https://github.com/ShoheiKIMURA389/The-Cryptocurrency-Auto-Trading-Application-bitBuyer-0.8.1.a)』はエンターテインメント性の提供を目的として、画面左部にシステムログを表示するサイドバーを設けており、ここに日本語で、現在行っている処理の内容をリアルタイムで表示いたします。このシステムログのテキストは[デバッグ](https://www.google.com/search?q=%E3%83%87%E3%83%90%E3%83%83%E3%82%B0%20%E3%81%A8%E3%81%AF)目的に使用可能なものでもありますが、基本的にはエンターテインメント性の提供が目的であるため、これが必要以上に蓄積されないようにすることでメモリの使用効率の向上を図っております。とはいえ、どちらかと言えばAI処理部分がリソース占有率の大部分を占めるため、目下の課題はこちらのパフォーマンスの向上にございます。
 
@@ -65,14 +83,17 @@ bitBuyerプロジェクトの最終的な目標は、あらゆるスタートア
 
 以下は今後の開発予定です。
 
-* HTTP APIへのリクエスト実行部分の開発再開。
-* HTTP APIへのリクエスト実行部分に応じた「接続先編集」画面のGUIの更新。
-* 暗号化キーの定期時間毎の変更機能。
-* AI処理部分（詳細な開発フローは今後ChatGPTと協議）。
-* エンジン（自動取引アルゴリズム）稼働状況画面のGUI。
-* 利益試算機能。
-* ChatGPTでの市場センチメント分析機能。
-* ヒストリカルデータのCSV保存機能。
+1. HTTP API実行部分の完成
+1. 接続先編集GUIの完成
+1. 暗号化キー定期更新機能（通信基盤）
+1. AI処理部分の構想と基礎実装
+1. 学習ログ構造の内部保存機能（FLの土台）
+1. モデル構造のバージョニング機構（FLに必須）
+1. フェデレーテッドラーニング・プロトタイプ（手動による学習重み共有）
+1. フル・フェデレーテッドラーニング（学習重みの統合と再配布の自動化）
+1. 利益試算機能（おまけ）
+1. ChatGPTによる市場センチメント分析機能（おまけ）
+1. ヒストリカルデータのCSV保存機能（おまけ）
 
 開発予定は進捗に応じて適宜追加及び変更されます。
 
