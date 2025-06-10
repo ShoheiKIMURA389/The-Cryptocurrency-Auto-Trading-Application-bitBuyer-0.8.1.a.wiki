@@ -1,5 +1,6 @@
 暗号資産自動取引アプリケーション『bitBuyer 0.8.1.a』のWikiへようこそ！<br>
 Welcome to The Cryptocurrency Auto Trading Application "bitBuyer 0.8.1.a" Wiki!
+¡Bienvenido al Wiki de la Aplicación de Comercio Automatizado de Criptomonedas “bitBuyer 0.8.1.a”!
 
 * [The bitBuyer 0.8.1.a's Wiki（日本語）](https://github.com/ShoheiKIMURA389/The-Cryptocurrency-Auto-Trading-Application-bitBuyer-0.8.1.a/wiki/The-bitBuyer-0.8.1.a's-Wiki（日本語）)
 * [The bitBuyer 0.8.1.a's Wiki (English)](https://github.com/ShoheiKIMURA389/The-Cryptocurrency-Auto-Trading-Application-bitBuyer-0.8.1.a/wiki/The-bitBuyer-0.8.1.a's-Wiki-(English))
