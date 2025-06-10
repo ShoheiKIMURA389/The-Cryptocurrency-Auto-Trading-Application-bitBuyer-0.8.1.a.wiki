@@ -3,6 +3,7 @@ Welcome to The Cryptocurrency Auto Trading Application "bitBuyer 0.8.1.a" Wiki!
 
 * [The bitBuyer 0.8.1.a's Wiki（日本語）](https://github.com/ShoheiKIMURA389/The-Cryptocurrency-Auto-Trading-Application-bitBuyer-0.8.1.a/wiki/The-bitBuyer-0.8.1.a's-Wiki（日本語）)
 * [The bitBuyer 0.8.1.a's Wiki (English)](https://github.com/ShoheiKIMURA389/The-Cryptocurrency-Auto-Trading-Application-bitBuyer-0.8.1.a/wiki/The-bitBuyer-0.8.1.a's-Wiki-(English))
+* [The bitBuyer 0.8.1.a's Wiki (Español)](https://github.com/ShoheiKIMURA389/The-Cryptocurrency-Auto-Trading-Application-bitBuyer-0.8.1.a/wiki/The-bitBuyer-0.8.1.a's-Wiki-(Espa%C3%B1ol))
 
 【開発参加希望者向け / For Those Interested in Participating in Development】
 * [bitBuyerコミュニティ規約](https://bitbuyer.dev/2025/03/16/bitbuyer-コミュニティ-規約)
