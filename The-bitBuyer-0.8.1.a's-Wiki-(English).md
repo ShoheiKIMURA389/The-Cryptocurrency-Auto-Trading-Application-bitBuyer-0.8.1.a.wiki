@@ -137,6 +137,8 @@ In crypto markets, a major issue arises from the phenomenon known as market homo
 
 Federated learning, as a form of decentralized collective intelligence, offers a compelling solution. It preserves the diversity of user nodes while enhancing the system’s overall adaptability and strategic creativity. Through this architecture, bitBuyer 0.8.1.a aspires to foster a dynamic environment where both users and the application itself can learn and evolve together — all while safeguarding privacy and ensuring the long-term viability of the project as open-source software.
 
+* [Federated Learning in Open Source: Real-World Implementations and the Design Logic Behind bitBuyer’s FL Architecture](https://bitbuyer.dev/2025/06/16/federated-learning-in-open-source-real-world-implementations-and-the-design-logic-behind-bitbuyers-fl-architecture/)
+
 ## Additional Features
 ### Continuous Operation & Performance Optimization
 The cryptocurrency automated trading AI application, codenamed "bitBuyer 0.8.1.a", is designed to execute automated cryptocurrency trading continuously, 24/7, 365 days a year. Given this requirement, it is essential to maximize the efficiency of AI processing and other system components while minimizing the application's resource consumption on the user's system.
