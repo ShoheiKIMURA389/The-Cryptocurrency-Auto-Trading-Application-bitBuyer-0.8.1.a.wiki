@@ -33,6 +33,7 @@ El objetivo final del bitBuyer Project es abrir el camino hacia un futuro en el 
 
 # Antecedentes del proyecto
 El bitBuyer Project se lanzó en octubre de 2023 con el objetivo de permitir que cualquier persona pueda automatizar fácilmente el comercio de criptomonedas. Esta decisión se basó en las siguientes observaciones:
+
 1. Hasta octubre de 2023, no existía ninguna aplicación que pudiera automatizar por completo el comercio de criptomonedas (al menos, ninguna que Shohei KIMURA hubiera podido encontrar).
 1. Se había vuelto una práctica común que las casas de cambio de criptomonedas ofrecieran diversas API (interfaces de programación de aplicaciones), lo que hacía técnicamente posible la automatización del comercio.
 1. La aparición de ChatGPT permitió que individuos desarrollaran aplicaciones de forma rápida y eficiente.
@@ -61,6 +62,7 @@ En definitiva, el bitBuyer Project busca aportar valor educativo a través de to
 Desde sus inicios hasta la actualidad, los proyectos de desarrollo de software de código abierto (OSS) han enfrentado un reto constante: obtener financiación suficiente para ofrecer incentivos a los colaboradores y mantener la infraestructura (como los costos del entorno de desarrollo, servidores y operación de sitios web).
 
 Para cubrir estos gastos, los líderes de proyecto suelen recurrir a:
+
 * Patrocinios de empresas u organizaciones
 * Subvenciones de programas de apoyo al software libre
 * Financiación corporativa, que a menudo exige alinear el rumbo del proyecto con los intereses de la empresa patrocinadora
@@ -79,10 +81,12 @@ El bitBuyer Project mantiene su compromiso con el desarrollo de esta solución, 
 La aplicación de inteligencia artificial para el comercio automatizado de criptomonedas, con el nombre en clave bitBuyer 0.8.1.a, ha sido diseñada para operar en macOS, que es el entorno de desarrollo utilizado por Shohei KIMURA. No obstante, esto no excluye su compatibilidad con otras plataformas, como Windows.
 
 Como parte de su política central de desarrollo, el proyecto se orienta a:
+
 * Minimizar la dependencia de funcionalidades específicas del sistema operativo siempre que sea posible.
 * Separar claramente los componentes que, inevitablemente, dependen del sistema operativo, de manera que los desarrolladores externos puedan adaptar el software a otras plataformas con un esfuerzo mínimo.
 
 Gracias a este enfoque, ampliar la compatibilidad o asegurar la funcionalidad multiplataforma resulta relativamente sencillo para desarrolladores externos. Sin embargo, pueden ser necesarias las siguientes modificaciones clave:
+
 1. Sustituir o reempaquetar bibliotecas que dependan de la arquitectura ARM de Apple (Apple Silicon).
 1. Modificar los componentes de procesamiento de IA que utilizan el Apple Neural Engine.
 
@@ -102,12 +106,14 @@ Sin embargo, sigue siendo fundamental que los usuarios comprendan los posibles r
 Otro aspecto importante a tener en cuenta es que bitBuyer 0.8.1.a ha sido probado exclusivamente en la casa de cambio de criptomonedas bitFlyer. Por lo tanto, su uso con otras plataformas de intercambio o brokers podría generar problemas de compatibilidad.
 
 No obstante, para garantizar la máxima flexibilidad, el proyecto ha sido diseñado con un alto grado de generalidad e incorpora referencias a la documentación de API de las principales casas de cambio japonesas, como:
+
 * bitbank
 * BitTrade
 * Coincheck
 * GMO Coin
 
 Además, el sistema de gestión de solicitudes HTTP a las APIs (actualmente en desarrollo) será compatible con múltiples formatos de cuerpo de solicitud, incluyendo:
+
 * JSON (formato más común)
 * XML
 * Parámetros estándar en la URL
@@ -129,11 +135,14 @@ En los mercados de criptomonedas, uno de los problemas recurrentes es el fenóme
 
 El aprendizaje federado, como forma de inteligencia colectiva descentralizada, ofrece una solución eficaz. Permite preservar la diversidad de los nodos de usuario al tiempo que mejora la adaptabilidad y creatividad estratégica del sistema en su conjunto. A través de esta arquitectura, bitBuyer 0.8.1.a aspira a fomentar un entorno dinámico en el que tanto los usuarios como la propia aplicación puedan aprender y evolucionar juntos — todo ello sin comprometer la privacidad y garantizando la sostenibilidad a largo plazo del proyecto como software de código abierto.
 
+* [Aprendizaje Federado en el Mundo Open Source: Casos Reales y la Arquitectura FL de bitBuyer Contada en Primera Persona](https://bitbuyer.dev/2025/06/16/aprendizaje-federado-en-el-mundo-open-source-casos-reales-y-la-arquitectura-fl-de-bitbuyer-contada-en-primera-persona/)
+
 # Funciones Adicionales
 Operación Continua y Optimización del Rendimiento
 La aplicación de inteligencia artificial para el comercio automatizado de criptomonedas, con el nombre en clave bitBuyer 0.8.1.a, está diseñada para ejecutar operaciones de forma continua: 24 horas al día, 7 días a la semana, los 365 días del año. Dado este requisito, es fundamental maximizar la eficiencia del procesamiento de IA y de los demás componentes del sistema, al tiempo que se minimiza el consumo de recursos del equipo del usuario.
 
 Para lograrlo, bitBuyer 0.8.1.a incorpora diversas optimizaciones, entre ellas:
+
 * Minimización del uso de memoria para evitar un consumo excesivo de recursos.
 * Gestión eficiente de registros (logs) para impedir que los archivos de sistema se acumulen más allá de un umbral definido.
 
@@ -148,6 +157,7 @@ Como parte de la experiencia de entretenimiento, bitBuyer 0.8.1.a incluirá una 
 
 ### 2. Análisis de Sentimiento del Mercado mediante ChatGPT
 Otra función orientada al entretenimiento permitirá a los usuarios consultar a ChatGPT para obtener análisis sobre el sentimiento del mercado.
+
 * Esta funcionalidad permitirá verificar si la estrategia de trading seleccionada por la IA está alineada con el sentimiento actual del mercado.
 * Si el usuario lo considera necesario, podrá incorporar su propio juicio en los datos de entrenamiento del modelo, influyendo así en las decisiones futuras.
 
@@ -170,6 +180,7 @@ La aplicación de inteligencia artificial para el comercio automatizado de cript
 ⸻
 
 Funciones Completadas
+
 * Interfaz gráfica de usuario (GUI)
 * Visualización de registros del sistema (logs)
 * Omisión selectiva de registros cuando sea necesario
@@ -181,6 +192,7 @@ Funciones Completadas
 ⸻
 
 Funciones Próximas y Planes de Desarrollo
+
 1. Finalización del módulo de ejecución de solicitudes HTTP a APIs
 1. Finalización de la GUI para editar destinos de conexión
 1. Mecanismo de actualización periódica de claves de cifrado (capa de comunicación)
