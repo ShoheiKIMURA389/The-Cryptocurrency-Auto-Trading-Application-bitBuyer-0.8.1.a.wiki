@@ -99,6 +99,7 @@ El modelo de IA ya entrenado estará disponible en el repositorio del proyecto e
 
 * [¿Por qué bitBuyer 0.8.1.a apostó por el aprendizaje automático en línea?](https://bitbuyer.dev/2025/06/02/por-que-bitbuyer-0-8-1-a-aposto-por-el-aprendizaje-automatico-en-linea/)
 * [IA sin código ni configuraciones: la visión de bitBuyer para el futuro del trading autoaprendido](https://bitbuyer.dev/2025/06/10/ia-sin-codigo-ni-configuraciones-la-vision-de-bitbuyer-para-el-futuro-del-trading-autoaprendido/)
+* [La filosofía de reducir opciones en el diseño de interfaces: una UX invisible hacia un futuro más libre](https://bitbuyer.dev/2025/06/22/la-filosofia-de-reducir-opciones-en-el-diseno-de-interfaces-una-ux-invisible-hacia-un-futuro-mas-libre/)
 
 Sin embargo, sigue siendo fundamental que los usuarios comprendan los posibles riesgos y las obligaciones fiscales asociadas al comercio de criptomonedas. Aunque bitBuyer 0.8.1.a simplifica el proceso de trading, los usuarios deben mantenerse informados sobre sus responsabilidades financieras.
 
